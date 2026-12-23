@@ -139,7 +139,7 @@
   ───────────────────────────────────────────────────────── */
   function initReveal() {
     const revealTargets = [
-      '.project-card', '.cert-card', '.cert-card-v2', '.timeline-card',
+      '.project-card', '.cert-card', '.cert-card-v2', '.exp-item', '.edu-item',
       '.stat-card', '.skills-pills-col', '.achievement-item',
       '.contact-card', '.contact-row-v2', '.research-card', '.highlight-item',
     ];
