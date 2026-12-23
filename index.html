@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sagar B. Suryawanshi — Cybersecurity | Cloud Security · Application Security | CompTIA Security+ Certified | AWS, Azure" />
+  <meta name="description" content="Sagar B. Suryawanshi, Information Security Engineer in Mumbai. Cloud security, endpoint security, SOC alert analysis and vulnerability management. CompTIA Security+ and AWS Certified Cloud Practitioner." />
   <meta name="robots" content="noindex, nofollow" />
 
   <!-- Security Headers (meta fallback — see security-headers.md for server-level config) -->
@@ -13,7 +13,7 @@
   <meta http-equiv="Referrer-Policy" content="no-referrer" />
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
 
-  <title>Sagar B. Suryawanshi — Cybersecurity</title>
+  <title>Sagar B. Suryawanshi — Information Security Engineer</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,16 +42,18 @@
       </button>
       <ul class="nav-links" id="nav-links" role="list">
         <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><button id="theme-toggle" aria-label="Switch to dark mode">
           <span class="theme-icon theme-icon-moon">🌙</span>
           <span class="theme-icon theme-icon-sun">☀️</span>
         </button></li>
-        <li><a id="nav-cv-btn" class="btn btn-accent btn-sm" aria-label="Download CV" href="https://github.com/CyberSec-Sagar-Security/Sagar-Suryawanshi/releases/download/resume-asset/f010569f919cc2a3114a.pdf" download>Download CV</a></li>
+        <li><a id="nav-cv-btn" class="btn btn-accent btn-sm js-cv-download" aria-label="Download CV">Download CV</a></li>
       </ul>
     </div>
   </nav>
@@ -65,15 +67,15 @@
         <div class="hero-content">
           <div class="hero-badge">
             <span class="badge-dot"></span>
-            <span>Available for Opportunities · India</span>
+            <span>Currently at Svatantra Microfin · Mumbai</span>
           </div>
           <h1 id="hero-heading">Sagar B. <span class="hero-name-accent">Suryawanshi</span></h1>
-          <p class="hero-title">Cybersecurity — Cloud · AppSec</p>
+          <p class="hero-title">Information Security Engineer</p>
           <div class="hero-keywords" role="list" aria-label="Specialisations">
             <span class="hero-keyword" role="listitem">Cloud Security</span>
-            <span class="hero-keyword" role="listitem">Application Security</span>
+            <span class="hero-keyword" role="listitem">Endpoint Security</span>
+            <span class="hero-keyword" role="listitem">SOC Alert Analysis</span>
             <span class="hero-keyword" role="listitem">Vulnerability Management</span>
-            <span class="hero-keyword" role="listitem">Security Architecture</span>
           </div>
           <div class="hero-cert-strip" aria-label="Certifications and training">
             <a href="https://www.credly.com/earner/earned/badge/61395869-3172-4bd4-8838-37af231abf1f" class="hero-cert-pill cert-comptia" target="_blank" rel="noopener noreferrer">CompTIA Security+ (SY0-701)</a>
@@ -83,13 +85,19 @@
             <a href="https://app.letsdefend.io/certificate/show/b172f6f9-4aa4-4c3f-a2d2-d482345f2731" class="hero-cert-pill cert-letsdefend" target="_blank" rel="noopener noreferrer">LetsDefend</a>
           </div>
           <p class="hero-tagline">
-            Building security tools across Cloud and AppSec, backed by CompTIA Security+ and AWS Cloud Practitioner certifications and published research.
+            I work across cloud and endpoint security at Svatantra Microfin, part of the Aditya Birla Group, where I validated and closed 50+ security incidents in four weeks. Outside work, I build and test my own security tools.
           </p>
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#experience" class="btn btn-primary">View Experience</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
             <a href="https://github.com/CyberSec-Sagar-Security" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">View GitHub</a>
           </div>
           <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-number">50+</span>
+              <span class="trust-label">Incidents Closed</span>
+            </div>
+            <div class="trust-divider"></div>
             <div class="trust-item">
               <span class="trust-number">2</span>
               <span class="trust-label">Certifications</span>
@@ -97,7 +105,7 @@
             <div class="trust-divider"></div>
             <div class="trust-item">
               <span class="trust-number">9</span>
-              <span class="trust-label">Security Projects</span>
+              <span class="trust-label">Projects</span>
             </div>
             <div class="trust-divider"></div>
             <div class="trust-item">
@@ -108,7 +116,7 @@
         </div>
         <div class="hero-photo-wrapper">
           <div class="hero-photo-ring">
-            <img id="hero-photo" alt="Sagar B. Suryawanshi — Cybersecurity" class="hero-photo" />
+            <img id="hero-photo" alt="Sagar B. Suryawanshi, Information Security Engineer" class="hero-photo" />
           </div>
           <div class="hero-photo-badge">
             <span class="photo-badge-icon">🛡️</span>
@@ -135,20 +143,20 @@
               I got into cybersecurity because I wanted to understand how things break, and more importantly, how to build them so they don't.
             </p>
             <p>
-              Over the past two years that's meant building things I could have just trusted instead: an AWS misconfiguration scanner rather than taking Security Hub's word for it, encryption built from scratch rather than assuming a server handles it properly. More recently it's ToolWarden, an AI-agent firewall that publishes its classifier's real failure rate on attacks it had never seen instead of the one number that would have looked better, and a Wazuh detection lab built specifically to find what the default rules get wrong, not just to run them.
+              That is now my job. I'm an Information Security Engineer at Svatantra Microfin, an NBFC-MFI that is part of the Aditya Birla Group, working across cloud and endpoint security. Day to day, I validate alerts escalated by the managed SOC, prioritise cloud vulnerabilities, and follow each fix until a rescan confirms it.
             </p>
             <p>
-              Yes, AWS has Security Hub. Yes, enterprise tools exist for everything I've built. The point was never to replace them. It was to understand them well enough that on day one of a role, I'm not learning what a misconfigured S3 bucket looks like. I already know, because I've written the code that finds them.
+              I got here by building things I could have just trusted instead: an AWS misconfiguration scanner rather than taking Security Hub's word for it, encryption built from scratch rather than assuming a server handles it properly, and a multi-VM home SOC lab. More recently it's ToolWarden, an AI-agent firewall that publishes its classifier's real failure rate on attacks it had never seen instead of the one number that would have looked better, and a Wazuh detection lab built specifically to find what the default rules get wrong, not just to run them.
             </p>
             <p>
-              I've finished my B.Sc. in Information Technology and I'm an immediate joiner, based in Mumbai and looking for a role where I can keep learning fast and contribute early. Cloud Security, Information Security, AppSec, Vulnerability Management, Secure Code Review: I want to work across all of it.
+              Yes, AWS has Security Hub. Yes, enterprise tools exist for everything I've built. The point was never to replace them. It was to understand them well enough that a finding makes sense to me before I act on it.
             </p>
             <div class="about-highlights">
               <div class="highlight-item">
-                <span class="highlight-icon">🎓</span>
+                <span class="highlight-icon">💼</span>
                 <div>
-                  <strong>B.Sc. Information Technology</strong>
-                  <span>KES' Shroff College of Arts and Commerce, Mumbai · Graduated April 2026</span>
+                  <strong>Current Role</strong>
+                  <span>Information Security Engineer, Svatantra Microfin · Since November 2026</span>
                 </div>
               </div>
               <div class="highlight-item">
@@ -159,10 +167,10 @@
                 </div>
               </div>
               <div class="highlight-item">
-                <span class="highlight-icon">📄</span>
+                <span class="highlight-icon">🗣️</span>
                 <div>
-                  <strong>Published Research</strong>
-                  <span>International Conference · ISBN: 978-93-342-8167-5</span>
+                  <strong>Languages</strong>
+                  <span>English (Fluent) · Hindi (Native) · Marathi (Native)</span>
                 </div>
               </div>
             </div>
@@ -171,25 +179,81 @@
             <div class="stat-card">
               <span class="stat-icon">☁️</span>
               <strong>Cloud Security</strong>
-              <span>AWS · Azure</span>
+              <span>CSPM · AWS</span>
             </div>
             <div class="stat-card">
-              <span class="stat-icon">🔐</span>
-              <strong>Application Security</strong>
-              <span>OWASP · Burp Suite · AppSec</span>
+              <span class="stat-icon">🛡️</span>
+              <strong>Endpoint Security</strong>
+              <span>EDR · MITRE ATT&amp;CK</span>
             </div>
             <div class="stat-card">
               <span class="stat-icon">🎯</span>
               <strong>Vulnerability Management</strong>
-              <span>CVSS · Risk Prioritization</span>
+              <span>CVE · CVSS · Fix Verification</span>
             </div>
             <div class="stat-card">
-              <span class="stat-icon">🛡️</span>
-              <strong>CompTIA Security+</strong>
-              <span>SY0-701 Certified</span>
+              <span class="stat-icon">🔐</span>
+              <strong>Application Security</strong>
+              <span>OWASP · Personal Projects</span>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EXPERIENCE SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="section-inner">
+        <div class="section-label">02 / Experience</div>
+        <h2 id="experience-heading">Professional Experience</h2>
+        <p class="section-subtext">My current role. Internal details are left out on purpose.</p>
+
+        <article class="exp-card" aria-labelledby="exp-svatantra">
+          <header class="exp-header">
+            <div>
+              <h3 id="exp-svatantra" class="exp-role">Information Security Engineer</h3>
+              <p class="exp-company">Svatantra Microfin Limited</p>
+              <p class="exp-meta">Part of the Aditya Birla Group · Head Office, Mumbai</p>
+            </div>
+            <span class="exp-date">Nov 2026 – Present</span>
+          </header>
+          <div class="exp-grid">
+            <div class="exp-item">
+              <h4 class="exp-item-title">Cloud Security Posture</h4>
+              <p>Review High and Critical vulnerability findings and misconfigurations across AWS workloads. Prioritise by CVSS severity, internet exposure and exploitability, draft remediation requests for the cloud vendor, and verify each fix with a rescan. 5 critical issue types covered so far.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">SOC Alert Analysis</h4>
+              <p>Validated and closed 50+ incidents in four weeks from alerts escalated by the managed SOC, covering AWS activity, endpoint detections and UEBA data-transfer alerts. Review IOCs, confirm activity with resource owners and users, and bring in the CISO on high and critical cases.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">Endpoint Detection &amp; Response</h4>
+              <p>Triage EDR detections by reviewing process trees, command lines, file hashes and host context. Map behaviour to MITRE ATT&amp;CK and recommend containment and remediation steps to the SOC team.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">Alert Correlation</h4>
+              <p>Cross-reference alerts across endpoint, cloud posture, DLP and AWS data to identify the affected users, hosts and cloud resources before recommending action.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">Reporting to Leadership</h4>
+              <p>Built and maintain a recurring CSPM dashboard report and CVE tracker for the CISO and management.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">AI Security</h4>
+              <p>Track AI-related cloud findings and AI-usage alerts, such as uploads to AI tools, to closure with the owning teams.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">Zero Trust &amp; DLP Administration</h4>
+              <p>Cleaned up the access platform by removing around 280 duplicate user and device records.</p>
+            </div>
+            <div class="exp-item">
+              <h4 class="exp-item-title">Post-Quantum TLS</h4>
+              <p>Wrote an adoption study and action plan for TLS 1.3 with hybrid ML-KEM key exchange, and briefed the CISO on it.</p>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -198,40 +262,99 @@
     ═══════════════════════════════════════════ -->
     <section id="skills" aria-labelledby="skills-heading">
       <div class="section-inner">
-        <div class="section-label">02 / Skills</div>
-        <h2 id="skills-heading">Technical Expertise</h2>
-        <p class="section-subtext">Hands-on skills across cloud security and application security, built through real projects and independent labs.</p>
+        <div class="section-label">03 / Skills</div>
+        <h2 id="skills-heading">Technical Skills</h2>
+        <p class="section-subtext">The first three tabs cover what I use at work. Anything marked Labs, and the AppSec tab, comes from my own projects.</p>
 
         <div class="skills-tabs">
           <div class="tab-nav" role="tablist" aria-label="Skill categories">
-            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-cloud" id="tabid-cloud">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-ops" id="tabid-ops">
+              <span class="tab-icon">🚨</span> Security Operations
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-cloud" id="tabid-cloud">
               <span class="tab-icon">☁️</span> Cloud Security
             </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-vulnmgmt" id="tabid-vulnmgmt">
+              <span class="tab-icon">🎯</span> Vulnerability Management
+            </button>
             <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-appsec" id="tabid-appsec">
-              <span class="tab-icon">🔐</span> AppSec
+              <span class="tab-icon">🔐</span> AppSec &amp; Architecture
             </button>
             <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-tools" id="tabid-tools">
-              <span class="tab-icon">🛠️</span> Tools &amp; Languages
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-vulnmgmt" id="tabid-vulnmgmt">
-              <span class="tab-icon">🔍</span> Vuln &amp; Architecture
+              <span class="tab-icon">🛠️</span> Tools &amp; Frameworks
             </button>
           </div>
 
-          <div class="tab-panel active" id="tab-cloud" role="tabpanel" aria-labelledby="tabid-cloud">
+          <div class="tab-panel active" id="tab-ops" role="tabpanel" aria-labelledby="tabid-ops">
             <div class="skills-pills-grid">
               <div class="skills-pills-col">
-                <h4 class="pills-group-label">AWS</h4>
+                <h4 class="pills-group-label">Triage &amp; Investigation</h4>
                 <div class="skill-pills">
-                  <span class="skill-pill">IAM &amp; Policies</span>
-                  <span class="skill-pill">GuardDuty</span>
-                  <span class="skill-pill">Security Hub</span>
-                  <span class="skill-pill">CloudTrail</span>
-                  <span class="skill-pill">S3 Bucket Policies</span>
+                  <span class="skill-pill">Alert Triage &amp; Validation</span>
+                  <span class="skill-pill">EDR Investigation</span>
+                  <span class="skill-pill">IOC Validation</span>
+                  <span class="skill-pill">UEBA Alert Review</span>
                 </div>
               </div>
               <div class="skills-pills-col">
-                <h4 class="pills-group-label">Azure</h4>
+                <h4 class="pills-group-label">Response</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Incident Response (NIST Lifecycle)</span>
+                  <span class="skill-pill">MITRE ATT&amp;CK Mapping</span>
+                  <span class="skill-pill">Escalation &amp; Remediation Reporting</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Data &amp; Access Security</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Data Loss Prevention (DLP)</span>
+                  <span class="skill-pill">Zero Trust Access (ZPA)</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Platforms</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Wiz (CSPM)</span>
+                  <span class="skill-pill">CrowdStrike Falcon (EDR)</span>
+                  <span class="skill-pill">Zscaler (DLP / ZPA)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-cloud" role="tabpanel" aria-labelledby="tabid-cloud" hidden>
+            <div class="skills-pills-grid">
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Posture Management</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">CSPM</span>
+                  <span class="skill-pill">Misconfiguration Remediation</span>
+                  <span class="skill-pill">Fix Verification</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">AWS</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">CloudTrail</span>
+                  <span class="skill-pill">IAM &amp; Policies</span>
+                  <span class="skill-pill">EC2</span>
+                  <span class="skill-pill">S3</span>
+                  <span class="skill-pill">VPC</span>
+                  <span class="skill-pill">Security Groups</span>
+                  <span class="skill-pill">Route 53</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">AWS (Labs)</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">GuardDuty</span>
+                  <span class="skill-pill">Security Hub</span>
+                  <span class="skill-pill">CIS Benchmarks</span>
+                  <span class="skill-pill">Cloud Threat Modelling</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Azure (Labs)</h4>
                 <div class="skill-pills">
                   <span class="skill-pill">Defender for Cloud</span>
                   <span class="skill-pill">Microsoft Sentinel</span>
@@ -239,14 +362,33 @@
                   <span class="skill-pill">Key Vault</span>
                 </div>
               </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-vulnmgmt" role="tabpanel" aria-labelledby="tabid-vulnmgmt" hidden>
+            <div class="skills-pills-grid">
               <div class="skills-pills-col">
-                <h4 class="pills-group-label">Concepts</h4>
+                <h4 class="pills-group-label">Prioritisation</h4>
                 <div class="skill-pills">
-                  <span class="skill-pill">Zero-Trust Architecture</span>
-                  <span class="skill-pill">CSPM</span>
-                  <span class="skill-pill">Cloud Threat Modelling</span>
-                  <span class="skill-pill">Shared Responsibility</span>
-                  <span class="skill-pill">CIS Benchmarks</span>
+                  <span class="skill-pill">CVE / CVSS Prioritisation</span>
+                  <span class="skill-pill">Internet Exposure Review</span>
+                  <span class="skill-pill">Exploitability Review</span>
+                  <span class="skill-pill">CVE / NVD Research</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Remediation</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Remediation Tracking</span>
+                  <span class="skill-pill">Vendor Follow-up</span>
+                  <span class="skill-pill">Fix Verification by Rescan</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Reporting</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">CSPM Dashboard Reporting</span>
+                  <span class="skill-pill">CVE Tracker</span>
                 </div>
               </div>
             </div>
@@ -261,93 +403,19 @@
                   <span class="skill-pill">SQL Injection</span>
                   <span class="skill-pill">XSS &amp; CSRF</span>
                   <span class="skill-pill">Auth &amp; Session Bugs</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Testing</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Burp Suite</span>
                   <span class="skill-pill">Web App Pentesting</span>
-                  <span class="skill-pill">OWASP ZAP</span>
                 </div>
               </div>
               <div class="skills-pills-col">
                 <h4 class="pills-group-label">Secure Development</h4>
                 <div class="skill-pills">
-                  <span class="skill-pill">Secure Code Review</span>
+                  <span class="skill-pill">Manual Code Review (Python, JS)</span>
+                  <span class="skill-pill">OWASP Secure Coding Practices</span>
                   <span class="skill-pill">Input Validation</span>
                   <span class="skill-pill">Cryptography (AES-256)</span>
                   <span class="skill-pill">RBAC Implementation</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Standards</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">NIST CSF</span>
-                  <span class="skill-pill">ISO 27001</span>
-                  <span class="skill-pill">MITRE ATT&amp;CK</span>
-                  <span class="skill-pill">CWE / CVE</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Secure Code Review</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Manual Code Review (Python, JS)</span>
-                  <span class="skill-pill">OWASP Secure Coding Practices</span>
                   <span class="skill-pill">Dependency Vulnerability Scanning</span>
                   <span class="skill-pill">Shift-Left Security</span>
-                  <span class="skill-pill">Threat Modelling in SDLC</span>
-                  <span class="skill-pill">Security Requirements Definition</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="tab-tools" role="tabpanel" aria-labelledby="tabid-tools" hidden>
-            <div class="skills-pills-grid">
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Languages</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Python</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Security Tools</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Burp Suite</span>
-                  <span class="skill-pill">Nmap</span>
-                  <span class="skill-pill">Wireshark</span>
-                  <span class="skill-pill">Metasploit</span>
-                  <span class="skill-pill">Kali Linux</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Dev &amp; Ops</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Git</span>
-                  <span class="skill-pill">Docker</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-<div class="tab-panel" id="tab-vulnmgmt" role="tabpanel" aria-labelledby="tabid-vulnmgmt" hidden>
-            <div class="skills-pills-grid">
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Assessment</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">CVSS Scoring (v3.1)</span>
-                  <span class="skill-pill">Nessus Scanning</span>
-                  <span class="skill-pill">CVE / NVD Research</span>
-                </div>
-              </div>
-              <div class="skills-pills-col">
-                <h4 class="pills-group-label">Process</h4>
-                <div class="skill-pills">
-                  <span class="skill-pill">Risk Prioritisation</span>
-                  <span class="skill-pill">Vulnerability Triage</span>
-                  <span class="skill-pill">Patch Workflow Design</span>
                 </div>
               </div>
               <div class="skills-pills-col">
@@ -363,104 +431,51 @@
               </div>
             </div>
           </div>
-        </div>
 
-
-      </div>
-    </section>
-
-
-    <!-- ═══════════════════════════════════════════
-         CERTIFICATIONS SECTION
-    ═══════════════════════════════════════════ -->
-    <section id="certifications" aria-labelledby="certs-heading">
-      <div class="section-inner certs-section-inner">
-        <div class="section-label">03 / Certifications</div>
-        <h2 id="certs-heading">Certifications</h2>
-        <p class="section-subtext"><span class="accent-text">Industry-Recognised</span> Credentials &amp; Qualifications</p>
-
-        <h3 class="certs-group-heading">Certifications</h3>
-        <div class="certs-grid-v2">
-
-          <!-- CompTIA Security+ — Featured -->
-          <div class="cert-card-v2 cert-card-v2-featured">
-            <div class="cert-ribbon">FEATURED</div>
-            <div class="cert-logo-wrap-v2">
-              <img src="Logos/CompTIA Security Plus Badge.png" alt="CompTIA Security+ Badge" class="cert-logo-img-v2">
+          <div class="tab-panel" id="tab-tools" role="tabpanel" aria-labelledby="tabid-tools" hidden>
+            <div class="skills-pills-grid">
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Frameworks</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">MITRE ATT&amp;CK</span>
+                  <span class="skill-pill">NIST CSF</span>
+                  <span class="skill-pill">CVSS</span>
+                  <span class="skill-pill">ISO 27001</span>
+                  <span class="skill-pill">CWE / CVE</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Systems &amp; Networking</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Windows</span>
+                  <span class="skill-pill">Linux</span>
+                  <span class="skill-pill">TCP/IP</span>
+                  <span class="skill-pill">DNS</span>
+                  <span class="skill-pill">HTTP/S</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Lab Tooling</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Burp Suite</span>
+                  <span class="skill-pill">OWASP ZAP</span>
+                  <span class="skill-pill">Nmap</span>
+                  <span class="skill-pill">Nessus</span>
+                  <span class="skill-pill">Wireshark</span>
+                  <span class="skill-pill">Metasploit</span>
+                  <span class="skill-pill">Kali Linux</span>
+                </div>
+              </div>
+              <div class="skills-pills-col">
+                <h4 class="pills-group-label">Languages &amp; Dev</h4>
+                <div class="skill-pills">
+                  <span class="skill-pill">Python</span>
+                  <span class="skill-pill">Git</span>
+                  <span class="skill-pill">Docker</span>
+                </div>
+              </div>
             </div>
-            <h3 class="cert-name-v2">CompTIA Security+</h3>
-            <p class="cert-issuer-v2">CompTIA</p>
-            <p class="cert-fullname-v2">Security Fundamentals Certification</p>
-            <p class="cert-date-v2">Issued 2024 · Expires 2027</p>
-            <a href="https://www.credly.com/earner/earned/badge/61395869-3172-4bd4-8838-37af231abf1f" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Security+ on Credly">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Verify
-            </a>
           </div>
-
-          <!-- AWS Cloud Practitioner -->
-          <div class="cert-card-v2">
-            <div class="cert-logo-wrap-v2">
-              <img src="Logos/AWS Cloud Practitioner.png" alt="AWS Cloud Practitioner Badge" class="cert-logo-img-v2">
-            </div>
-            <h3 class="cert-name-v2">AWS Cloud Practitioner</h3>
-            <p class="cert-issuer-v2">AWS</p>
-            <p class="cert-fullname-v2">Cloud Fundamentals Certification</p>
-            <p class="cert-date-v2">Issued 2026 · Expires 2029</p>
-            <a href="https://www.credly.com/earner/earned/badge/639bf303-361f-4379-92c0-7fa3e99a8a46" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify AWS Cloud Practitioner on Credly">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Verify
-            </a>
-          </div>
-
-        </div>
-
-        <h3 class="certs-group-heading">Training &amp; Courses Completed</h3>
-        <div class="certs-grid-v2">
-
-          <!-- Google Cybersecurity -->
-          <div class="cert-card-v2">
-            <div class="cert-logo-wrap-v2">
-              <img src="Logos/Google Certificate Logo.png" alt="Google Cybersecurity Certificate Logo" class="cert-logo-img-v2">
-            </div>
-            <h3 class="cert-name-v2">Google Cybersecurity</h3>
-            <p class="cert-issuer-v2">Google / Coursera</p>
-            <p class="cert-fullname-v2">Professional Cybersecurity Certificate</p>
-            <a href="https://www.coursera.org/account/accomplishments/specialization/BBI4LDE7CDW9" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify Google Cybersecurity Certificate on Coursera">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Verify
-            </a>
-          </div>
-
-          <!-- Cisco SOC -->
-          <div class="cert-card-v2">
-            <div class="cert-logo-wrap-v2">
-              <img src="Logos/Cisco SOC.svg" alt="Cisco SOC Logo" class="cert-logo-img-v2">
-            </div>
-            <h3 class="cert-name-v2">Cisco SOC</h3>
-            <p class="cert-issuer-v2">Cisco / Coursera</p>
-            <p class="cert-fullname-v2">Security Operations Centre</p>
-            <a href="https://www.coursera.org/account/accomplishments/verify/WEK4QU74UZ9W" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify Cisco SOC on Coursera">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Verify
-            </a>
-          </div>
-
-          <!-- LetsDefend -->
-          <div class="cert-card-v2">
-            <div class="cert-logo-wrap-v2">
-              <img src="Logos/Letsdefend.png" alt="LetsDefend Logo" class="cert-logo-img-v2">
-            </div>
-            <h3 class="cert-name-v2">SOC Analyst Path</h3>
-            <p class="cert-issuer-v2">LetsDefend</p>
-            <p class="cert-fullname-v2">SOC Analyst Learning Path</p>
-            <p class="cert-date-v2">Completed Dec 2025</p>
-            <a href="https://app.letsdefend.io/certificate/show/b172f6f9-4aa4-4c3f-a2d2-d482345f2731" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify LetsDefend SOC Analyst certificate">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Verify
-            </a>
-          </div>
-
         </div>
       </div>
     </section>
@@ -472,7 +487,7 @@
       <div class="section-inner">
         <div class="section-label">04 / Projects</div>
         <h2 id="projects-heading">Security Projects</h2>
-        <p class="section-subtext">Hands-on builds demonstrating practical security engineering — each project solves a real-world problem.</p>
+        <p class="section-subtext">Personal projects, built and tested outside work.</p>
 
         <div class="projects-grid">
 
@@ -501,9 +516,54 @@
             </div>
           </article>
 
-          <!-- 02 PhishSentinel -->
-          <article class="project-card project-featured" aria-labelledby="proj-phishsentinel">
+          <!-- 02 CloudGuard -->
+          <article class="project-card project-featured" aria-labelledby="proj-cloudguard">
             <div class="project-number">02</div>
+            <div class="project-content">
+              <h3 id="proj-cloudguard" class="project-title">CloudGuard</h3>
+              <p class="project-impact">☁️ AWS cloud misconfiguration detection tool for proactive security auditing</p>
+              <p class="project-desc">Misconfigured AWS environments are behind some of the most costly cloud breaches. CloudGuard automates detection of exposed EC2 instances, disabled CloudTrail logging, and open S3 buckets — checks drawn directly from the CIS AWS Foundations Benchmark — and outputs a prioritised risk report. Built entirely with Python and Boto3. No third-party scanning engine: pure SDK-level interrogation of the AWS environment.</p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">AWS SDK (Boto3)</span>
+                <span class="tag">Cloud Security</span>
+                <span class="tag">IAM Analysis</span>
+                <span class="tag">S3 Audit</span>
+                <span class="tag">EC2</span>
+                <span class="tag">CloudTrail</span>
+              </div>
+              <a href="https://github.com/CyberSec-Sagar-Security/cloudguard" class="project-link" rel="noopener noreferrer" target="_blank" aria-label="View CloudGuard on GitHub">
+                View on GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- 03 Wazuh Purple Team Lab -->
+          <article class="project-card" aria-labelledby="proj-wazuhlab">
+            <div class="project-number">03</div>
+            <div class="project-content">
+              <div class="project-research-badge">In Progress · Detection Engineering</div>
+              <h3 id="proj-wazuhlab" class="project-title">Wazuh Purple Team Lab</h3>
+              <p class="project-impact">🧪 Purple team lab testing whether Wazuh's detection rules actually catch real attacks</p>
+              <p class="project-desc">Installing a SIEM isn't the same as having working detection — vendor rulesets ship generic and have to be proven against real attacks first. This lab simulates real MITRE ATT&CK techniques against a monitored Windows endpoint, then checks what Wazuh's default ruleset actually catches. Cycle 1, covering 3 techniques, already found real problems: one generated zero alerts, one falsely flagged normal activity as Critical 18+ times, and one real persistence technique scored as Low severity. Each was fixed with a custom rule and re-tested. Actively expanding next: broader technique coverage, one-command provisioning.</p>
+              <p class="project-stats">Cycle 1 · 3 tactics tested · 3 custom rules written</p>
+              <div class="project-tags">
+                <span class="tag">Wazuh</span>
+                <span class="tag">Sysmon</span>
+                <span class="tag">Atomic Red Team</span>
+                <span class="tag">MITRE ATT&amp;CK</span>
+                <span class="tag">PCRE2</span>
+                <span class="tag">Purple Team</span>
+              </div>
+              <a href="https://github.com/CyberSec-Sagar-Security/Wazuh-Purple-Team-Lab" class="project-link" rel="noopener noreferrer" target="_blank" aria-label="View Wazuh Purple Team Lab on GitHub">
+                View on GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 PhishSentinel -->
+          <article class="project-card project-featured" aria-labelledby="proj-phishsentinel">
+            <div class="project-number">04</div>
             <div class="project-content">
               <div class="project-research-badge">ML · Detection Engineering</div>
               <h3 id="proj-phishsentinel" class="project-title">PhishSentinel</h3>
@@ -530,51 +590,6 @@
                   Live on HuggingFace Spaces ↗
                 </a>
               </div>
-            </div>
-          </article>
-
-          <!-- 03 CloudGuard -->
-          <article class="project-card project-featured" aria-labelledby="proj-cloudguard">
-            <div class="project-number">03</div>
-            <div class="project-content">
-              <h3 id="proj-cloudguard" class="project-title">CloudGuard</h3>
-              <p class="project-impact">☁️ AWS cloud misconfiguration detection tool for proactive security auditing</p>
-              <p class="project-desc">Misconfigured AWS environments are behind some of the most costly cloud breaches. CloudGuard automates detection of exposed EC2 instances, disabled CloudTrail logging, and open S3 buckets — checks drawn directly from the CIS AWS Foundations Benchmark — and outputs a prioritised risk report. Built entirely with Python and Boto3. No third-party scanning engine: pure SDK-level interrogation of the AWS environment.</p>
-              <div class="project-tags">
-                <span class="tag">Python</span>
-                <span class="tag">AWS SDK (Boto3)</span>
-                <span class="tag">Cloud Security</span>
-                <span class="tag">IAM Analysis</span>
-                <span class="tag">S3 Audit</span>
-                <span class="tag">EC2</span>
-                <span class="tag">CloudTrail</span>
-              </div>
-              <a href="https://github.com/CyberSec-Sagar-Security/cloudguard" class="project-link" rel="noopener noreferrer" target="_blank" aria-label="View CloudGuard on GitHub">
-                View on GitHub →
-              </a>
-            </div>
-          </article>
-
-          <!-- 04 Wazuh Purple Team Lab -->
-          <article class="project-card" aria-labelledby="proj-wazuhlab">
-            <div class="project-number">04</div>
-            <div class="project-content">
-              <div class="project-research-badge">In Progress · Detection Engineering</div>
-              <h3 id="proj-wazuhlab" class="project-title">Wazuh Purple Team Lab</h3>
-              <p class="project-impact">🧪 Purple team lab testing whether Wazuh's detection rules actually catch real attacks</p>
-              <p class="project-desc">Installing a SIEM isn't the same as having working detection — vendor rulesets ship generic and have to be proven against real attacks first. This lab simulates real MITRE ATT&CK techniques against a monitored Windows endpoint, then checks what Wazuh's default ruleset actually catches. Cycle 1, covering 3 techniques, already found real problems: one generated zero alerts, one falsely flagged normal activity as Critical 18+ times, and one real persistence technique scored as Low severity. Each was fixed with a custom rule and re-tested. Actively expanding next: broader technique coverage, one-command provisioning.</p>
-              <p class="project-stats">Cycle 1 · 3 tactics tested · 3 custom rules written</p>
-              <div class="project-tags">
-                <span class="tag">Wazuh</span>
-                <span class="tag">Sysmon</span>
-                <span class="tag">Atomic Red Team</span>
-                <span class="tag">MITRE ATT&amp;CK</span>
-                <span class="tag">PCRE2</span>
-                <span class="tag">Purple Team</span>
-              </div>
-              <a href="https://github.com/CyberSec-Sagar-Security/Wazuh-Purple-Team-Lab" class="project-link" rel="noopener noreferrer" target="_blank" aria-label="View Wazuh Purple Team Lab on GitHub">
-                View on GitHub →
-              </a>
             </div>
           </article>
 
@@ -685,11 +700,144 @@
     </section>
 
     <!-- ═══════════════════════════════════════════
+         CERTIFICATIONS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="certifications" aria-labelledby="certs-heading">
+      <div class="section-inner certs-section-inner">
+        <div class="section-label">05 / Certifications</div>
+        <h2 id="certs-heading">Certifications</h2>
+        <p class="section-subtext"><span class="accent-text">Industry-Recognised</span> Credentials &amp; Qualifications</p>
+
+        <h3 class="certs-group-heading">Certifications</h3>
+        <div class="certs-grid-v2">
+
+          <!-- CompTIA Security+ — Featured -->
+          <div class="cert-card-v2 cert-card-v2-featured">
+            <div class="cert-ribbon">FEATURED</div>
+            <div class="cert-logo-wrap-v2">
+              <img src="Logos/CompTIA Security Plus Badge.png" alt="CompTIA Security+ Badge" class="cert-logo-img-v2">
+            </div>
+            <h3 class="cert-name-v2">CompTIA Security+</h3>
+            <p class="cert-issuer-v2">CompTIA</p>
+            <p class="cert-fullname-v2">SY0-701</p>
+            <p class="cert-date-v2">Issued 2024 · Valid to 2027</p>
+            <a href="https://www.credly.com/earner/earned/badge/61395869-3172-4bd4-8838-37af231abf1f" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Security+ on Credly">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Verify
+            </a>
+          </div>
+
+          <!-- AWS Cloud Practitioner -->
+          <div class="cert-card-v2">
+            <div class="cert-logo-wrap-v2">
+              <img src="Logos/AWS Cloud Practitioner.png" alt="AWS Cloud Practitioner Badge" class="cert-logo-img-v2">
+            </div>
+            <h3 class="cert-name-v2">AWS Certified Cloud Practitioner</h3>
+            <p class="cert-issuer-v2">Amazon Web Services</p>
+            <p class="cert-fullname-v2">Foundational Level</p>
+            <p class="cert-date-v2">Issued Aug 2026 · Valid to Aug 2029</p>
+            <a href="https://www.credly.com/earner/earned/badge/639bf303-361f-4379-92c0-7fa3e99a8a46" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify AWS Cloud Practitioner on Credly">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Verify
+            </a>
+          </div>
+
+        </div>
+
+        <h3 class="certs-group-heading">Training &amp; Courses Completed</h3>
+        <div class="certs-grid-v2">
+
+          <!-- Google Cybersecurity -->
+          <div class="cert-card-v2">
+            <div class="cert-logo-wrap-v2">
+              <img src="Logos/Google Certificate Logo.png" alt="Google Cybersecurity Certificate Logo" class="cert-logo-img-v2">
+            </div>
+            <h3 class="cert-name-v2">Google Cybersecurity</h3>
+            <p class="cert-issuer-v2">Google / Coursera</p>
+            <p class="cert-fullname-v2">Professional Cybersecurity Certificate</p>
+            <a href="https://www.coursera.org/account/accomplishments/specialization/BBI4LDE7CDW9" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify Google Cybersecurity Certificate on Coursera">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Verify
+            </a>
+          </div>
+
+          <!-- Cisco SOC -->
+          <div class="cert-card-v2">
+            <div class="cert-logo-wrap-v2">
+              <img src="Logos/Cisco SOC.svg" alt="Cisco SOC Logo" class="cert-logo-img-v2">
+            </div>
+            <h3 class="cert-name-v2">Cisco SOC</h3>
+            <p class="cert-issuer-v2">Cisco / Coursera</p>
+            <p class="cert-fullname-v2">Security Operations Centre</p>
+            <a href="https://www.coursera.org/account/accomplishments/verify/WEK4QU74UZ9W" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify Cisco SOC on Coursera">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Verify
+            </a>
+          </div>
+
+          <!-- LetsDefend -->
+          <div class="cert-card-v2">
+            <div class="cert-logo-wrap-v2">
+              <img src="Logos/Letsdefend.png" alt="LetsDefend Logo" class="cert-logo-img-v2">
+            </div>
+            <h3 class="cert-name-v2">SOC Analyst Path</h3>
+            <p class="cert-issuer-v2">LetsDefend</p>
+            <p class="cert-fullname-v2">SOC Analyst Learning Path</p>
+            <p class="cert-date-v2">Completed Dec 2025</p>
+            <a href="https://app.letsdefend.io/certificate/show/b172f6f9-4aa4-4c3f-a2d2-d482345f2731" class="cert-verify-btn-v2" target="_blank" rel="noopener noreferrer" aria-label="Verify LetsDefend SOC Analyst certificate">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Verify
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         EDUCATION SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="education" aria-labelledby="education-heading">
+      <div class="section-inner">
+        <div class="section-label">06 / Education</div>
+        <h2 id="education-heading">Education</h2>
+
+        <div class="edu-list">
+          <article class="edu-item edu-item-main">
+            <div class="edu-year">2026</div>
+            <div class="edu-body">
+              <h3 class="edu-title">B.Sc. Information Technology</h3>
+              <p class="edu-school">University of Mumbai</p>
+              <p class="edu-detail">KES' B.K. Shroff College of Arts and M.H. Shroff College of Commerce, Kandivli, Mumbai</p>
+            </div>
+            <div class="edu-score">CGPA 7.71 / 10 · Grade A</div>
+          </article>
+          <article class="edu-item">
+            <div class="edu-year">2023</div>
+            <div class="edu-body">
+              <h3 class="edu-title">HSC (Commerce)</h3>
+              <p class="edu-school">Maharashtra Board</p>
+            </div>
+            <div class="edu-score">74.50%</div>
+          </article>
+          <article class="edu-item">
+            <div class="edu-year">2021</div>
+            <div class="edu-body">
+              <h3 class="edu-title">SSC</h3>
+              <p class="edu-school">Maharashtra Board</p>
+            </div>
+            <div class="edu-score">79.80%</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
          RESEARCH SECTION
     ═══════════════════════════════════════════ -->
     <section id="research" aria-labelledby="research-heading">
       <div class="section-inner">
-        <div class="section-label">05 / Research &amp; Achievements</div>
+        <div class="section-label">07 / Research</div>
         <h2 id="research-heading">Research &amp; Publications</h2>
 
         <div class="research-card" role="article">
@@ -697,11 +845,11 @@
           <h3 class="research-title">Building Cyber Resilience: The Interplay of Offensive and Defensive Security Strategies</h3>
           <p class="research-meta">
             <strong>Author:</strong> Sagar Balasaheb Suryawanshi<br />
-            <strong>Institution:</strong> KES' Shroff College of Arts and Commerce, Mumbai<br />
+            <strong>Institution:</strong> KES' B.K. Shroff College of Arts and M.H. Shroff College of Commerce, Mumbai<br />
             <strong>Year:</strong> 2024
           </p>
           <p class="research-abstract">
-            How much does offensive security knowledge actually improve defensive outcomes? This paper argues that red team, blue team, and purple team functions must be structurally connected — not run in silos — to build genuine cyber resilience. Supported by case study analysis of real breach scenarios, it maps specific offensive techniques to the defensive controls they bypass, and proposes an integrated resilience framework for organisations. Published at international conference, 2024 (ISBN: 978-93-342-8167-5).
+            How much does offensive security knowledge actually improve defensive outcomes? This paper argues that red team, blue team, and purple team functions must be structurally connected — not run in silos — to build genuine cyber resilience. Supported by case study analysis of real breach scenarios, it maps specific offensive techniques to the defensive controls they bypass, and proposes an integrated resilience framework for organisations. Presented at an international student research conference and published in its peer-reviewed proceedings, 2024 (ISBN: 978-93-342-8167-5).
           </p>
           <div class="research-tags">
             <span class="tag tag-gold">Published</span>
@@ -717,38 +865,6 @@
             <button id="research-cert-btn" class="cert-verify-link research-cert-btn" type="button" aria-label="View Research Paper Publication Certificate">View Publication Certificate →</button>
           </div>
         </div>
-
-        <div class="achievements-grid">
-          <div class="achievement-item achievement-accent">
-            <span class="achievement-icon">🏆</span>
-            <div>
-              <strong>Research Paper Author</strong>
-              <span>Authored a paper on building cyber resilience through offensive and defensive security strategies — published at an international conference (2024) while at KES' Shroff College of Arts and Commerce.</span>
-            </div>
-          </div>
-          <div class="achievement-item achievement-accent">
-            <span class="achievement-icon">🛡️</span>
-            <div>
-              <strong>CompTIA Security+ (SY0-701)</strong>
-              <span>Passed one of the most rigorous entry-level security certification exams in the industry.</span>
-            </div>
-          </div>
-          <div class="achievement-item">
-            <span class="achievement-icon">🔬</span>
-            <div>
-              <strong>Full SOC Lab Build</strong>
-              <span>Independently designed, built, and operated a multi-VM SOC environment for continuous skills development.</span>
-            </div>
-          </div>
-          <div class="achievement-item achievement-accent">
-            <span class="achievement-icon">☁️</span>
-            <div>
-              <strong>AWS Cloud Practitioner</strong>
-              <span>Earned AWS's foundational cloud certification, validating concepts applied directly in CloudGuard.</span>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -757,9 +873,9 @@
     ═══════════════════════════════════════════ -->
     <section id="contact" aria-labelledby="contact-heading">
       <div class="section-inner contact-section-inner-v2">
-        <div class="section-label">06 / Contact</div>
+        <div class="section-label">08 / Contact</div>
         <h2 id="contact-heading">Get In Touch</h2>
-        <p class="section-subtext">Reach out for <span class="accent-text">conversation, collaboration, or opportunities</span></p>
+        <p class="section-subtext">Reach out for <span class="accent-text">security conversations, collaboration or research</span></p>
 
         <div class="contact-list-v2">
 
@@ -769,9 +885,9 @@
             </div>
             <div class="contact-info-v2">
               <span class="contact-label-v2">Email</span>
-              <span class="contact-value-v2">sagar.suryawanshi@outlook.in</span>
+              <span class="contact-value-v2">suryawanshi.sagar@hotmail.com</span>
             </div>
-            <button class="copy-btn-v2" data-copy="sagar.suryawanshi@outlook.in" aria-label="Copy email address">
+            <button class="copy-btn-v2" data-copy="suryawanshi.sagar@hotmail.com" aria-label="Copy email address">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Copy
             </button>
@@ -813,18 +929,18 @@
 
           <div class="contact-row-v2">
             <div class="contact-icon-wrap-v2" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
             </div>
             <div class="contact-info-v2">
-              <span class="contact-label-v2">Availability</span>
-              <span class="contact-value-v2">Immediate joiner · Across India · On-site · Remote · Hybrid</span>
+              <span class="contact-label-v2">Current Role</span>
+              <span class="contact-value-v2">Information Security Engineer · Svatantra Microfin</span>
             </div>
           </div>
 
         </div>
 
         <div class="contact-cta-wrap-v2">
-          <a id="contact-cv-btn" class="btn btn-primary" aria-label="Download CV" href="https://github.com/CyberSec-Sagar-Security/Sagar-Suryawanshi/releases/download/resume-asset/f010569f919cc2a3114a.pdf" download>
+          <a id="contact-cv-btn" class="btn btn-primary js-cv-download" aria-label="Download CV">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download CV
           </a>
@@ -838,14 +954,15 @@
   <footer role="contentinfo">
     <div class="footer-inner">
       <p class="footer-legal">© <span id="footer-year">2026</span> Sagar B. Suryawanshi. All rights reserved.</p>
-      <p class="footer-tagline">Cybersecurity · Cloud Security · Application Security</p>
-      <p class="footer-legal">Actively seeking Cybersecurity roles across India · Open to Graduate &amp; Junior positions</p>
+      <p class="footer-tagline">Cloud Security · Endpoint Security · Vulnerability Management</p>
+      <p class="footer-legal">Projects and opinions on this site are my own, not my employer's.</p>
     </div>
   </footer>
 
   <!-- Scripts — deferred, no inline event handlers -->
   <script src="assets/js/photo.js" defer></script>
   <script src="assets/js/research-cert.js" defer></script>
+  <script src="assets/js/resume.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
